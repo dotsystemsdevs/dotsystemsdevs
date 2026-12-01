@@ -14,3 +14,5 @@ Small app studio from Scandinavia making apps people actually use. [stackpine.ap
 - 🌲 **[pineflow](https://github.com/dotsystemsdevs/pineflow)**: from an idea to a mobile app in the App Store, with Claude Code
 - 🪦 **[commitmentissues](https://github.com/dotsystemsdevs/commitmentissues-website)**: death certificates for abandoned GitHub repos
 - 🚴 **[openbikeradar](https://github.com/dotsystemsdevs/openbikeradar)**: a DIY Garmin Varia
+
+See what we are working on at **[stackpine.app](https://stackpine.app)**
